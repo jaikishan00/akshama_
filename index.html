@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI World – Explore the Future</title>
+<meta name="description" content="Learn artificial intelligence, AI tools, machine learning and future technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo"><span class="dot"></span>AI World</a>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About AI</a><a href="#tools">AI Tools</a>
+    <a href="#apps">Applications</a><a href="#ml">Machine Learning</a><a href="#future">Future</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="actions">
+    <button id="searchBtn" class="icon" aria-label="Search">🔍</button>
+    <button id="themeBtn" class="icon" aria-label="Toggle dark and light mode">🌙</button>
+    <button id="burger" class="icon burger" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<div id="searchBox" class="searchbox" hidden>
+  <input id="q" type="search" placeholder="Search topics, e.g. robot, ChatGPT, neural…" aria-label="Search">
+  <div id="results"></div>
+</div>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h1>Discover the World of Artificial Intelligence</h1>
+    <p>Explore how AI is transforming our world.</p>
+    <div class="row"><a class="btn" href="#about">Explore AI</a><a class="btn ghost" href="#tools">See AI tools</a></div>
+    <ul class="stats"><li><b id="c1" data-n="7">0</b> sections to learn</li><li><b id="c2" data-n="10">0</b> AI tools covered</li><li><b id="c3" data-n="6">0</b> industries explored</li></ul>
+  </div>
+  <svg class="brain" viewBox="0 0 400 400" aria-label="Neural network illustration" role="img">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="200" cy="200" r="190" fill="url(#glow)"/>
+    <circle cx="200" cy="200" r="150" fill="none" stroke="url(#g)" stroke-width="1" stroke-dasharray="4 8" class="spin"/>
+    <g id="net" stroke="url(#g)" stroke-width="1.2" opacity=".55"></g>
+    <g id="nodes"></g>
+    <rect x="160" y="160" width="80" height="80" rx="22" fill="url(#g)" class="pulse"/>
+    <text x="200" y="212" text-anchor="middle" font-size="34" font-weight="700" fill="#fff" font-family="Space Grotesk, sans-serif">AI</text>
+  </svg>
+</section>
+
+<section id="about" class="sec">
+  <h2>About AI</h2>
+  <p class="lead searchable" data-k="what is artificial intelligence definition">Artificial Intelligence is the ability of a computer to do tasks that normally need human thinking, such as understanding language, recognising pictures, making decisions and learning from experience.</p>
+  <div class="grid g2">
+    <article class="card searchable" data-k="history timeline turing dartmouth deep blue alphago">
+      <h3>A short history of AI</h3>
+      <ol class="timeline">
+        <li><b>1950</b> Alan Turing asks, "Can machines think?" and proposes the Turing Test.</li>
+        <li><b>1956</b> The term "Artificial Intelligence" is coined at the Dartmouth workshop.</li>
+        <li><b>1997</b> IBM's Deep Blue beats chess champion Garry Kasparov.</li>
+        <li><b>2012</b> Deep learning wins image-recognition contests by a big margin.</li>
+        <li><b>2016</b> AlphaGo defeats a world champion at Go.</li>
+        <li><b>2022 onward</b> Generative AI chatbots and image tools reach millions of people.</li>
+      </ol>
+    </article>
+    <article class="card searchable" data-k="how ai works data model training prediction">
+      <h3>How AI works</h3>
+      <div class="steps">
+        <div><span>1</span><p><b>Collect data</b> Text, images, numbers or sounds.</p></div>
+        <div><span>2</span><p><b>Train a model</b> The computer finds patterns in the data.</p></div>
+        <div><span>3</span><p><b>Test it</b> We check answers on data it has not seen.</p></div>
+        <div><span>4</span><p><b>Use it</b> The model predicts, recommends or creates.</p></div>
+      </div>
+    </article>
+  </div>
+  <h3 class="sub">Types of Artificial Intelligence</h3>
+  <div class="grid g4">
+    <article class="card searchable" data-k="narrow ai weak ai"><h4>Narrow AI</h4><p>Built for one job, like voice assistants or spam filters. All AI today is of this kind.</p></article>
+    <article class="card searchable" data-k="general ai agi"><h4>General AI</h4><p>A future system that could learn any task a human can. It does not exist yet.</p></article>
+    <article class="card searchable" data-k="super ai superintelligence"><h4>Super AI</h4><p>A theoretical AI smarter than people in every area. Still only an idea.</p></article>
+    <article class="card searchable" data-k="reactive limited memory theory of mind"><h4>By ability</h4><p>Reactive machines, limited-memory systems (like self-driving cars) and theory-of-mind AI.</p></article>
+  </div>
+</section>
+
+<section id="tools" class="sec alt">
+  <h2>AI Tools</h2>
+  <p class="lead">Popular tools to try. Pick a category to filter.</p>
+  <div class="chips" id="chips"><button class="on" data-f="all">All</button><button data-f="chat">Chat</button><button data-f="image">Design &amp; Image</button><button data-f="work">Writing &amp; Productivity</button></div>
+  <div class="grid g3" id="toolGrid">
+    <article class="card tool searchable" data-c="chat" data-k="chatgpt openai chatbot"><div class="ic">💬</div><h4>ChatGPT</h4><p>OpenAI's chatbot for answering questions, writing, coding help and brainstorming.</p></article>
+    <article class="card tool searchable" data-c="chat" data-k="gemini google"><div class="ic">✨</div><h4>Google Gemini</h4><p>Google's assistant that works with text, images and Google apps.</p></article>
+    <article class="card tool searchable" data-c="chat work" data-k="microsoft copilot office"><div class="ic">🧭</div><h4>Microsoft Copilot</h4><p>Adds AI help to Word, Excel, PowerPoint and Windows.</p></article>
+    <article class="card tool searchable" data-c="image" data-k="canva design"><div class="ic">🎨</div><h4>Canva AI</h4><p>Create posters, slides and social posts with AI-assisted design tools.</p></article>
+    <article class="card tool searchable" data-c="image" data-k="midjourney image art"><div class="ic">🖼️</div><h4>Midjourney</h4><p>Turns written prompts into detailed, artistic images.</p></article>
+    <article class="card tool searchable" data-c="work" data-k="grammarly writing"><div class="ic">✍️</div><h4>Grammarly</h4><p>Checks grammar, clarity and tone as you write.</p></article>
+    <article class="card tool searchable" data-c="work" data-k="notion ai notes productivity"><div class="ic">🗂️</div><h4>Notion AI</h4><p>Summarises notes, drafts pages and organises your work.</p></article>
+    <article class="card tool searchable" data-c="work" data-k="otter transcription meeting"><div class="ic">🎙️</div><h4>Otter.ai</h4><p>Turns meetings and lectures into searchable written notes.</p></article>
+    <article class="card tool searchable" data-c="work" data-k="perplexity research search"><div class="ic">🔎</div><h4>Perplexity</h4><p>An AI search tool that answers with sources you can check.</p></article>
+  </div>
+</section>
+
+<section id="apps" class="sec">
+  <h2>Applications of AI</h2>
+  <p class="lead">Select a field to see how AI helps.</p>
+  <div class="grid g3 apps">
+    <button class="card app searchable" data-k="healthcare medical doctor disease" data-t="Healthcare" data-d="AI reads X-rays and scans, spots disease early, speeds up drug discovery and helps doctors plan treatment."><div class="ic">🩺</div><h4>Healthcare</h4></button>
+    <button class="card app searchable" data-k="education school student learning" data-t="Education" data-d="Personal tutors adapt to each student's pace, grade quizzes quickly and explain hard ideas in simple words."><div class="ic">🎓</div><h4>Education</h4></button>
+    <button class="card app searchable" data-k="business marketing finance customer" data-t="Business" data-d="Companies use AI for customer support, sales forecasts, fraud detection and personalised marketing."><div class="ic">📈</div><h4>Business</h4></button>
+    <button class="card app searchable" data-k="robotics robot factory" data-t="Robotics" data-d="Robots with AI vision assemble products, deliver items, explore dangerous places and assist in surgery."><div class="ic">🤖</div><h4>Robotics</h4></button>
+    <button class="card app searchable" data-k="transportation self driving car traffic" data-t="Transportation" data-d="AI powers navigation, traffic prediction, driver-assist features and self-driving research."><div class="ic">🚗</div><h4>Transportation</h4></button>
+    <button class="card app searchable" data-k="entertainment games music movies" data-t="Entertainment" data-d="Streaming apps recommend shows, games create smarter characters and artists use AI to make music and visuals."><div class="ic">🎬</div><h4>Entertainment</h4></button>
+  </div>
+  <div id="appInfo" class="card info" aria-live="polite"><h4>Choose a field</h4><p>Tap any card above to learn how AI is used there.</p></div>
+</section>
+
+<section id="ml" class="sec alt">
+  <h2>Machine Learning</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab" class="on" data-p="p1">Machine Learning</button>
+    <button role="tab" data-p="p2">Deep Learning</button>
+    <button role="tab" data-p="p3">Neural Networks</button>
+    <button role="tab" data-p="p4">Real-world examples</button>
+  </div>
+  <div class="panel card searchable on" id="p1" data-k="machine learning supervised unsupervised reinforcement"><h3>Introduction to Machine Learning</h3><p>Machine learning (ML) lets computers learn from examples instead of following fixed rules. There are three main styles: <b>supervised</b> learning (learn from labelled examples), <b>unsupervised</b> learning (find hidden groups) and <b>reinforcement</b> learning (learn by trial, error and rewards).</p></div>
+  <div class="panel card searchable" id="p2" data-k="deep learning layers"><h3>Deep Learning</h3><p>Deep learning is a part of ML that uses neural networks with many layers. More layers let the system learn simple features first, such as edges in a photo, and then complex ones, such as faces. It powers speech recognition, translation and image generation.</p></div>
+  <div class="panel card searchable" id="p3" data-k="neural networks neurons"><h3>Neural Networks</h3><p>A neural network is made of connected nodes called neurons, loosely inspired by the brain. Each connection has a weight. During training the weights are adjusted little by little until the output becomes accurate.</p>
+    <div class="demo"><label>Try it: slide the input <input id="inp" type="range" min="0" max="100" value="40"></label><p>Input <b id="vi">40</b> → weight 0.8 → output <b id="vo">32</b> → <b id="vd">Medium signal</b></p></div></div>
+  <div class="panel card searchable" id="p4" data-k="examples netflix maps spam face unlock"><h3>Real-world examples</h3><ul class="ticks"><li>Streaming apps suggesting what to watch next.</li><li>Email filters catching spam.</li><li>Phones unlocking with your face.</li><li>Maps predicting travel time from live traffic.</li><li>Banks flagging unusual card payments.</li></ul></div>
+</section>
+
+<section id="future" class="sec">
+  <h2>Future of AI</h2>
+  <div class="grid g3">
+    <article class="card searchable" data-k="latest innovations multimodal agents generative"><h3>Latest innovations</h3><ul class="ticks"><li>Multimodal models that understand text, images and audio together.</li><li>AI agents that carry out multi-step tasks.</li><li>AI that runs privately on phones and laptops.</li></ul></article>
+    <article class="card searchable" data-k="opportunities careers jobs skills"><h3>Future opportunities</h3><ul class="ticks"><li>New careers: prompt designer, data analyst, AI ethicist.</li><li>Faster science, from climate models to new medicines.</li><li>Learning tools that reach every student.</li></ul></article>
+    <article class="card searchable" data-k="everyday life daily home smart assistant"><h3>AI in everyday life</h3><ul class="ticks"><li>Smart assistants that plan your day.</li><li>Photo apps that fix and organise pictures.</li><li>Translators that let you talk across languages.</li></ul></article>
+  </div>
+  <div class="card callout"><h3>Using AI responsibly</h3><p>AI can make mistakes and can reflect bias in its data. Always check important facts, protect your private information and use AI to support your learning, not replace it.</p></div>
+</section>
+
+<section id="contact" class="sec alt">
+  <h2>Contact Us</h2>
+  <div class="grid g2">
+    <form id="form" class="card" novalidate>
+      <label>Name<input id="fn" required autocomplete="name"></label>
+      <label>Email<input id="fe" type="email" required autocomplete="email"></label>
+      <label>Message<textarea id="fm" rows="4" required></textarea></label>
+      <p id="msg" role="status"></p>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+    <div class="card">
+      <h3>Email</h3><p><a href="mailto:hello@aiworld.example">hello@aiworld.example</a></p>
+      <h3>Follow us</h3>
+      <div class="social"><a href="https://x.com" target="_blank" rel="noopener">X</a><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div><a href="#home" class="logo"><span class="dot"></span>AI World</a><p>Explore the future, one idea at a time.</p></div>
+  <nav aria-label="Footer"><a href="#about">About AI</a><a href="#tools">AI Tools</a><a href="#apps">Applications</a><a href="#ml">Machine Learning</a><a href="#future">Future</a><a href="#contact">Contact</a></nav>
+  <p class="copy">© 2026 AI World. Made for curious learners.</p>
+</footer>
+<button id="top" class="icon top" aria-label="Back to top" hidden>↑</button>
+<script src="script.js"></script>
+</body>
+</html>
